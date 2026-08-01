@@ -1,0 +1,702 @@
+{% extends "base.html" %}
+
+{% block title %}PCS Puri Construction Services - Building Excellence{% endblock %}
+
+{% block content %}
+<div class="w-full">
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 shadow-lg" style="background-color: #0D1B2A;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-26">
+                <div class="flex items-center space-x-2">
+                    <div style="background-color: #ffffff; border-radius: 6px; padding: 2px 4px;">
+<img src="{{ url_for('static', filename='images/logo.png') }}" 
+                        alt="PCS Puri Logo" 
+                        class="h-10 w-auto hover:opacity-80 transition-opacity">
+</div>
+                    <span class="font-bold text-lg hidden sm:inline" style="color: #D4A017;">Puri Construction Services</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link font-medium" style="color: #D4A017;">Home</a>
+                    <a href="#about" class="nav-link font-medium" style="color: #D4A017;">About Us</a>
+                    <!-- Leadership Link Added Before Services for Desktop -->
+                    <a href="#leadership" class="nav-link font-medium" style="color: #D4A017;">Our Leadership</a>
+                    <a href="#services" class="nav-link font-medium" style="color: #D4A017;">Services</a>
+                    <a href="#legacy" class="nav-link font-medium" style="color: #D4A017;">Legacy</a>
+                    <a href="#contact" class="nav-link font-medium" style="color: #D4A017;">Contact</a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-2xl" style="color: #D4A017;">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden pb-4" style="background-color: #0D1B2A;">
+            <a href="#home" class="mobile-nav-link block px-4 py-3 font-medium transition-all duration-200 hover:pl-6 border-l-4 border-transparent" style="color: #D4A017; hover:border-color: #D4A017;">Home</a>
+            <a href="#about" class="mobile-nav-link block px-4 py-3 font-medium transition-all duration-200 hover:pl-6 border-l-4 border-transparent" style="color: #D4A017;">About Us</a>
+            <!-- Leadership Link Added Before Services for Mobile -->
+            <a href="#leadership" class="mobile-nav-link block px-4 py-3 font-medium transition-all duration-200 hover:pl-6 border-l-4 border-transparent" style="color: #D4A017;">Our Leadership</a>
+            <a href="#services" class="mobile-nav-link block px-4 py-3 font-medium transition-all duration-200 hover:pl-6 border-l-4 border-transparent" style="color: #D4A017;">Services</a>
+            <a href="#legacy" class="mobile-nav-link block px-4 py-3 font-medium transition-all duration-200 hover:pl-6 border-l-4 border-transparent" style="color: #D4A017;">Legacy</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-3 font-medium transition-all duration-200 hover:pl-6 border-l-4 border-transparent" style="color: #D4A017;">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section pt-26" style="background-image: linear-gradient(rgba(13,27,42,0.35), rgba(13,27,42,0.40)), url('{{ url_for('static', filename='images/hero-background.jpg') }}');">
+        <div class="text-center text-white fade-in px-4 mt-36 sm:mt-44 md:mt-20">
+            <h1 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-4 sm:mb-6 leading-tight">
+                <p>Building Excellence, Honoring Legacy | Residential & Commercial </p>Construction Specialists in Punjab.
+            </h1>
+        <!-- <p class="text-xl md:text-2xl mb-8 opacity-90 max-w-2xl mx-auto">
+                PCS Puri Construction Services - Transforming Dreams into Reality with Quality and Innovation
+            </p> -->
+            <div class="flex flex-col sm:flex-row gap-3 sm:gap-5 justify-center">
+                <a href="#contact" class="px-6 sm:px-8 py-2 sm:py-3 bg-yellow-500 text-black font-bold rounded-lg inline-block hover:bg-yellow-400 hover:shadow-lg transition-all duration-300 transform hover:scale-105 text-sm sm:text-base">
+                    Get in Touch
+                </a>
+                <a href="#about" class="px-6 sm:px-8 py-2 sm:py-3 border-2 border-yellow-500 text-yellow-400 font-bold rounded-lg inline-block hover:bg-yellow-500 hover:text-black transition-all duration-300 transform hover:scale-105 text-sm sm:text-base">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-12 sm:py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-12 slide-up">
+                <!-- Top Highlight Legacy Paragraph -->
+        <div class="mb-6 px-4 max-w-4xl mx-auto">
+            <p class="text-gray-900 text-base sm:text-lg font-bold text-center leading-relaxed">
+                Built on a 60-year legacy of engineering excellence rooted in the historic foundations of Nazir & Company, PURI CONSTRUCTION SERVICES delivers premium turnkey residential luxury houses, corporate office developments, and integrated building material supply lines across Punjab.
+            </p>
+        </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
+                    <span class="section-title">About Us</span>
+                </h2>
+                <p class="text-gray-600 text-sm sm:text-base md:text-lg max-w-3xl mx-auto mt-4 sm:mt-8">
+                At PURI CONSTRUCTION SERVICES, we do not merely manage labor; we command projects. Headquartered in New Garden Town, Lahore, our firm proudly anchors its operations in the monumental legacy of Alhaj Sheikh Nazir Ahmad, the legendary founder of Nazir & Company and the historic first license holder of the Pakistan Engineering Council (PEC).
+            </p>
+            <p class="text-gray-600 text-sm sm:text-base md:text-lg max-w-3xl mx-auto mt-4 sm:mt-8">
+                By fusing the massive infrastructure engineering heritage of Nazir & Company and the traditional civil craftsmanship of Style Crafts with a modern corporate identity forged in elite military-grade precision and life-critical medical discipline, we ensure your real estate asset stands as an unshakeable monument to quality. We operate across Pakistan on a strict, transparent baseline of absolute honesty, line-item Bill of Quantities (BOQ) pricing, and an ironclad zero-kickback procurement workflow.
+            </p>
+        </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+                <div class="slide-up">
+                    <img src="{{ url_for('static', filename='images/AboutUs.png') }}" 
+                        alt="Construction Site" 
+                        class="rounded-lg shadow-lg h-60 sm:h-72 md:h-80 w-full object-contain hover:shadow-2xl transition-shadow duration-300"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="bg-gradient-to-br from-purple-100 to-purple-50 rounded-lg p-8 h-60 sm:h-72 md:h-80 flex items-center justify-center hidden"
+                        style="display: none;">
+                        <i class="fas fa-hard-hat text-purple-400 text-6xl sm:text-7xl md:text-9xl opacity-50"></i>
+                    </div>
+                </div>
+                
+                <div class="slide-up space-y-4 sm:space-y-6">
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-2 sm:mb-3">Our Mission</h3>
+                        <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                            To transform complex architectural plans into flawless physical realities, maintaining the highest engineering standards and strict time management across all projects nationwide.
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-2 sm:mb-3">Our Vision</h3>
+                        <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                            To lead the construction industry through absolute operational transparency, engineering excellence, and ethical commerce, establishing structures built on decades of trust.
+                        </p>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-4 pt-4 sm:pt-6">
+                        <div class="text-center">
+                            <p class="text-2xl sm:text-3xl font-bold" style="color: #D4A017;">12+</p>
+                            <p class="text-gray-600 text-xs sm:text-sm">Years Experience</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-2xl sm:text-3xl font-bold" style="color: #D4A017;">100+</p>
+                            <p class="text-gray-600 text-xs sm:text-sm">Projects</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Our Leadership Section -->
+<section id="leadership" spellcheck="false" class="py-16 bg-gray-50 border-t border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Heading -->
+        <div class="text-center mb-12">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
+                <span class="section-title">Our Leadership</span>
+            </h2>
+        </div>
+
+        <!-- 3-Column Grid Layout -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+            
+            <!-- 1. Muhammad Qasim Puri -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 h-full flex flex-col justify-between">
+                <div>
+                    <div class="w-full h-64 mb-4 rounded-lg overflow-hidden">
+                        <img src="{{ url_for('static', filename='images/qasim.jpg') }}" alt="Sheikh Muhammad Qasim Puri" class="w-full h-full object-cover">
+                    </div>
+                    <div class="mb-4">
+                        <h3 class="text-xl font-bold text-gray-900">Sheikh Muhammad Qasim Puri</h3>
+                        <p class="text-sm font-semibold text-blue-600 uppercase tracking-wider">Managing Partner & Founder</p>
+                    </div>
+                    <div class="space-y-4 text-gray-600 text-sm leading-relaxed">
+                        <p><strong class="text-gray-800 block mb-1">Corporate Vision & Identity:</strong> Construction is more than just assembly; it is the act of building a nation's future on the foundations of its past. Puri Construction Services represents the intersection of a lifelong passion for structural creation and a profound family heritage of national infrastructure development and absolute integrity.</p>
+                        <p><strong class="text-gray-800 block mb-1">Institutional Heritage:</strong> My path was inspired early by the legendary contributions of my maternal grandfather, Alhaj Sheikh Nazir Ahmad, the founder of Nazir & Company and the very first licensed holder of the Pakistan Engineering Council (PEC). He proved that absolute honesty and technical brilliance are the only true paths to sustainable success.</p>
+                        <p><strong class="text-gray-800 block mb-1">Operational Precision & Discipline:</strong> Shaped by the elite standards of my paternal lineage—including military-grade composure under high stakes and surgical precision—I bring unyielding discipline and strict time management to every project, guaranteeing that your building investment is executed seamlessly.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Saad Nauman Butt -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 h-full flex flex-col justify-between">
+                <div>
+                    <div class="w-full h-64 mb-4 rounded-lg overflow-hidden">
+                        <div class="w-full h-full bg-gray-100 flex flex-col items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-24 h-24 text-gray-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg><p class="text-gray-400 text-sm mt-2">Photo Coming Soon</p></div>
+                    </div>
+                    <div class="mb-4">
+                        <h3 class="text-xl font-bold text-gray-900">Saad Nauman Butt</h3>
+                        <p class="text-sm font-semibold text-blue-600 uppercase tracking-wider">Chief Operating Officer</p>
+                    </div>
+                    <div class="space-y-4 text-gray-600 text-sm leading-relaxed">
+                        <p><strong class="text-gray-800 block mb-1">Engineering Excellence & Structural Quality:</strong> My mission is to transform complex architectural designs into flawless physical realities. I ensure absolute compliance with international structural engineering standards, maintaining a strict emphasis on premium material selection and long-term structural durability.</p>
+                        <p><strong class="text-gray-800 block mb-1">Ethical Foundations & Professional Mentorship:</strong> Bringing a unique blend of formal Islamic jurisprudence ('Alimiyyah) and extensive hands-on expertise in large-scale residential development, I operate on an uncompromising foundation of honesty and transparency. Our business model is built to ensure corporate integrity and absolute accountability on every job site.</p>
+                        <p><strong class="text-gray-800 block mb-1">Operational Transparency & Site Oversight:</strong> We practice a strict, 100% transparent procurement model with completely open-book accounting, ensuring zero hidden costs or unauthorized vendor markups for our clients. I directly oversee project timelines and enforce rigorous field workforce checklists to guarantee total safety, precision, and client peace of mind.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Sheikh Muhammad Abdullah Puri -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 h-full flex flex-col justify-between">
+                <div>
+                    <div class="w-full h-64 mb-4 rounded-lg overflow-hidden">
+                        <img src="{{ url_for('static', filename='images/abdullah.jpg') }}" alt="Sheikh Muhammad Abdullah Puri" class="w-full h-full object-cover">
+                    </div>
+                    <div class="mb-4">
+                        <h3 class="text-xl font-bold text-gray-900">Sheikh Muhammad Abdullah Puri</h3>
+                        <p class="text-sm font-semibold text-blue-600 uppercase tracking-wider">Head of Sales & Strategic Growth</p>
+                    </div>
+                    <div class="space-y-4 text-gray-600 text-sm leading-relaxed">
+                        <p><strong class="text-gray-800 block mb-1">Corporate Legacy & Client Trust:</strong> We do not merely sell commercial property layouts or residential contracts; we invite our clients to anchor their assets within a 60-year tradition of trust. For us, a relationship begins—not ends—the moment a contract is signed.</p>
+                        <p><strong class="text-gray-800 block mb-1">Fiscal Intelligence & Asset Protection:</strong> Bringing the precision of an expert accountant and CEO of A. Munawar & Co., I ensure every project's financial planning is highly optimized. Our transparent approach completely protects your investment from unexpected cost overruns.</p>
+                        <p><strong class="text-gray-800 block mb-1">Strategic Networks & Project Efficiency:</strong> Using our deep strategic networks and data-backed, line-by-line Bill of Quantities (BOQ) frameworks, we secure swift approvals and maximize material efficiency without ever compromising on structural integrity.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+    <section id="services" class="py-12 sm:py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-12 slide-up">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
+                    <span class="section-title">Our Services</span>
+                </h2>
+                <p class="text-gray-600 text-sm sm:text-base md:text-lg max-w-3xl mx-auto mt-4 sm:mt-8">
+                    Comprehensive construction solutions tailored to meet your specific needs
+                </p>
+            </div>
+            
+            <div id="services-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6">
+                <!-- Services will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects/Legacy Section -->
+    <section id="legacy" class="py-12 sm:py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-12 slide-up">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
+                    <span class="section-title">Our Legacy</span>
+                </h2>
+                <p class="text-gray-600 text-sm sm:text-base md:text-lg max-w-3xl mx-auto mt-4 sm:mt-8">
+                    When your dream meet our Expertise.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-12 md:gap-20 mb-12 md:mb-20" id="projects-container">
+                <!-- Projects will be loaded here by JavaScript -->
+            </div>
+            
+            <!-- Image Lightbox Modal -->
+            <div id="lightbox" class="hidden fixed inset-0 bg-black bg-opacity-90 z-50 flex items-center justify-center p-4">
+                <div class="relative max-w-4xl max-h-96 w-full h-full flex items-center justify-center">
+                    <img id="lightbox-image" src="" alt="Fullscreen" class="max-w-full max-h-full object-contain rounded-lg">
+                    <button id="lightbox-close" class="absolute top-4 right-4 text-white text-4xl hover:text-gray-300 transition-colors bg-black bg-opacity-50 rounded-full w-12 h-12 flex items-center justify-center">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    <button id="lightbox-prev" class="absolute left-4 top-1/2 transform -translate-y-1/2 text-white text-3xl hover:text-gray-300 transition-colors bg-black bg-opacity-50 rounded-full w-12 h-12 flex items-center justify-center">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button id="lightbox-next" class="absolute right-4 top-1/2 transform -translate-y-1/2 text-white text-3xl hover:text-gray-300 transition-colors bg-black bg-opacity-50 rounded-full w-12 h-12 flex items-center justify-center">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+            </div>
+            
+            <!--  Video Section -->
+            <div class="my-12 md:my-20 py-8 md:py-16 px-4 sm:px-0">
+                <h3 class="text-2xl sm:text-3xl font-bold text-center mb-8 md:mb-12">Watch Our Work</h3>
+                <div class="max-w-6xl mx-auto bg-gray-200 rounded-lg overflow-hidden shadow-lg" style="aspect-ratio: 16/9;">
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/xzuKh89vofk" 
+                            title="PCS Puri Construction Services" frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+            
+            <!-- Timeline -->
+            <div class="mt-12 md:mt-16 px-4 sm:px-0">
+                <h3 class="text-2xl sm:text-3xl font-bold text-center mb-8 md:mb-12">Our Milestones</h3>
+                <div class="max-w-4xl mx-auto">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
+                        <div class="legacy-item">
+                            <p class="text-2xl font-bold text-gray-800 mb-2">2019</p>
+                            <p class="text-gray-600">Company Founded</p>
+                        </div>
+                        <div class="legacy-item">
+                            <p class="text-2xl font-bold text-gray-800 mb-2">2022</p>
+                            <p class="text-gray-600">Expanded to Commercial Projects</p>
+                        </div>
+                        <div class="legacy-item">
+                            <p class="text-2xl font-bold text-gray-800 mb-2">2026</p>
+                            <p class="text-gray-600">100th Project Completed</p>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-12 sm:py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-12 slide-up">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
+                    <span class="section-title">Contact Us</span>
+                </h2>
+                <p class="text-gray-600 text-sm sm:text-base md:text-lg max-w-3xl mx-auto mt-4 sm:mt-8">
+                    Get in touch with us today. We'd love to discuss your project!
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 md:gap-8 mb-8 md:mb-12">
+                <!-- Contact Info Cards -->
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <i class="fas fa-map-marker-alt text-gray-800 text-2xl sm:text-3xl mb-4"></i>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2">Address</h3>
+                    <p class="text-sm sm:text-base text-gray-600"><strong><br>1st Floor 122 Abu Bakar Block <br>New Garden town Lahore</strong></p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <i class="fas fa-phone text-gray-800 text-2xl sm:text-3xl mb-4"></i>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2">Phone</h3>
+                    <div class="flex flex-col items-center gap-2 text-sm sm:text-base text-gray-600">
+                        <strong>
+                            <a href="https://wa.me/923030755552" target="_blank" class="flex items-center gap-2 hover:text-green-600 transition-colors">
+                                <span>+92 303 0755552</span>
+                                <i class="fab fa-whatsapp text-green-500 text-2xl"></i>
+                            </a>
+                        </strong>
+                        
+                        <strong>Available 9:00 AM - 9:00 PM PKT</strong>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <i class="fas fa-envelope text-gray-800 text-2xl sm:text-3xl mb-4"></i>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2">Email</h3>
+                    <p class="text-sm sm:text-base text-gray-600">
+                        <strong class="copy-email cursor-pointer hover:text-blue-600 transition-colors" 
+                                title="Click to copy email">pcpl2626@gmail.com</strong>
+                        <br><br><strong>Available 24/7</strong>
+                    </p>
+                    <p class="text-xs text-gray-500 mt-2 copy-feedback" style="display:none;">Copied to clipboard!</p>
+                </div>
+            </div>
+            
+            <!-- Contact Form -->
+            <div class="max-w-4xl mx-auto bg-white p-4 sm:p-6 md:p-8 rounded-lg shadow-lg">
+                <form id="contact-form" action="https://formspree.io/f/mpqbgkwz" method="POST" class="space-y-4 sm:space-y-6">
+                    <div class="grid md:grid-cols-2 gap-4 sm:gap-6">
+                        <div>
+                            <label class="block text-gray-700 font-bold mb-2 text-sm sm:text-base">Full Name</label>
+                            <input type="text" id="name" name="name" required 
+                                class="input-field w-full px-4 py-3 rounded-lg focus:outline-none text-sm sm:text-base" 
+                                placeholder="Your Name">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-bold mb-2 text-sm sm:text-base">Email</label>
+                            <input type="email" id="email" name="email" required 
+                                class="input-field w-full px-4 py-3 rounded-lg focus:outline-none text-sm sm:text-base" 
+                                placeholder="your@email.com">
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-4 sm:gap-6">
+                        <div>
+                            <label class="block text-gray-700 font-bold mb-2 text-sm sm:text-base">Phone (Optional)</label>
+                            <input type="tel" id="phone" name="phone" 
+                                class="input-field w-full px-4 py-3 rounded-lg focus:outline-none text-sm sm:text-base" 
+                                placeholder="+92 XXXXXXXXXX">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-bold mb-2 text-sm sm:text-base">Subject</label>
+                            <input type="text" id="subject" name="subject" required 
+                                class="input-field w-full px-4 py-3 rounded-lg focus:outline-none text-sm sm:text-base" 
+                                placeholder="Project Inquiry">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-gray-700 font-bold mb-2 text-sm sm:text-base">Message</label>
+                        <textarea id="message" name="message" required rows="5" 
+                                class="input-field w-full px-4 py-3 rounded-lg focus:outline-none resize-none text-sm sm:text-base" 
+                                placeholder="Tell us about your project..."></textarea>
+                    </div>
+                    
+                    <div>
+                        <button type="submit" class="w-full py-3 font-bold rounded-lg text-sm sm:text-base" style="background-color: #D4A017; color: #0D1B2A;">
+                            Send Message
+                        </button>
+                    </div>
+                    
+                    <div id="form-message" class="hidden text-center p-4 rounded-lg"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background-color: #0D1B2A;" class="text-white py-8 sm:py-12 border-t border-yellow-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 mb-6 sm:mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div style="background-color: #ffffff; border-radius: 6px; padding: 2px 4px;">
+                        <img src="{{ url_for('static', filename='images/logo.png') }}" 
+                        alt="PCS Puri Logo" 
+                        class="h-16 w-auto">
+                        </div>
+                    </div>
+                    <p style="color: #a0aec0;">Building excellence with quality, innovation, and dedication.</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4" style="color: #D4A017;">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:font-semibold" style="color: #a0aec0;">Home</a></li>
+                        <li><a href="#about" class="hover:font-semibold" style="color: #a0aec0;">About</a></li>
+                        <li><a href="#leadership" class="hover:font-semibold" style="color: #a0aec0;">Our Leadership</a></li>
+                        <li><a href="#services" class="hover:font-semibold" style="color: #a0aec0;">Services</a></li>
+                        <li><a href="#contact" class="hover:font-semibold" style="color: #a0aec0;">Contact</a></li>
+                    </ul>
+                </div>
+            <div>
+    <h4 class="text-lg sm:text-xl font-bold mb-4 sm:mb-6" style="color: #D4A017;">Connect With Us</h4>
+    <div class="flex gap-2 sm:gap-3 md:gap-6 items-start justify-center sm:justify-start">
+        <!-- Facebook -->
+        <div class="text-center">
+            <a href="https://www.facebook.com/share/17hYMNmkn7/" class="text-blue-400 hover:text-blue-300 text-2xl sm:text-3xl md:text-5xl transition-colors inline-block mb-1 sm:mb-2 md:mb-3" title="Facebook"><i class="fab fa-facebook"></i></a>
+            <div id="qr-facebook" class="bg-white p-1 rounded-lg flex justify-center hidden sm:flex text-xs md:text-base"></div>
+        </div>
+        
+        <!-- YouTube -->
+        <div class="text-center">
+            <a href="https://youtube.com/@puriconstructionservices?si=0ZmFyfXYxe2LijEj/" class="text-red-400 hover:text-red-300 text-2xl sm:text-3xl md:text-5xl transition-colors inline-block mb-1 sm:mb-2 md:mb-3" title="YouTube"><i class="fab fa-youtube"></i></a>
+            <div id="qr-youtube" class="bg-white p-1 rounded-lg flex justify-center hidden sm:flex text-xs md:text-base"></div>
+        </div>
+        
+        <!-- LinkedIn -->
+        <div class="text-center">
+            <a href="https://www.linkedin.com/company/puri-construction-services/" class="text-blue-400 hover:text-blue-300 text-2xl sm:text-3xl md:text-5xl transition-colors inline-block mb-1 sm:mb-2 md:mb-3" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <div id="qr-linkedin" class="bg-white p-1 rounded-lg flex justify-center hidden sm:flex text-xs md:text-base"></div>
+        </div>
+        
+        <!-- Instagram -->
+        <div class="text-center">
+            <a href="https://www.instagram.com/puriconstructions?igsh=MWhoeW0xY3JxbXRyZw==" class="text-pink-400 hover:text-pink-300 text-2xl sm:text-3xl md:text-5xl transition-colors inline-block mb-1 sm:mb-2 md:mb-3" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <div id="qr-instagram" class="bg-white p-1 rounded-lg flex justify-center hidden sm:flex text-xs md:text-base"></div>
+        </div>
+    </div>
+</div>
+        </div>
+        <div class="text-center mt-6 pt-6" style="border-top: 0.5px solid #D4A017; color: #a0aec0; font-size: 13px;">
+            © 2026 Puri Construction Services. All Rights Reserved.
+        </div>
+    </footer>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // Close mobile menu when clicking on a link
+            document.querySelectorAll('#mobile-menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        }
+        
+        // Load Services
+        async function loadServices() {
+            try {
+                const response = await fetch('/api/services');
+                const services = await response.json();
+                const container = document.getElementById('services-container');
+                
+                container.innerHTML = services.map(service => `
+                    <div class="service-card p-6 rounded-lg bg-white text-center">
+                        <div class="text-5xl mb-4 flex justify-center">${service.icon}</div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">${service.name}</h3>
+                        <p class="text-gray-600">${service.description}</p>
+                    </div>
+                `).join('');
+            } catch (error) {
+                console.error('Error loading services:', error);
+            }
+        }
+        
+        async function loadProjects() {
+    try {
+        const response = await fetch('/api/projects');
+        const projects = await response.json();
+        const container = document.getElementById('projects-container');
+
+        container.style.display = 'grid';
+        container.style.gridTemplateColumns = 'repeat(3, 1fr)';
+        container.style.gap = '32px';
+
+        const imageFiles = ['legacy-1.jpg', 'project-1.jpg', 'project-2.jpg', 'project-3.jpg', 'project-4.jpg', 'project-5.jpg'];
+
+        container.innerHTML = imageFiles.map((file, index) => `
+            <div style="overflow: hidden; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.12); cursor: pointer;"
+                class="lightbox-trigger" data-index="${index}">
+                <img src="/static/images/${file}"
+                    style="width: 100%; height: 280px; object-fit: cover; display: block; transition: transform 0.3s ease;"
+                    onmouseover="this.style.transform='scale(1.05)'"
+                    onmouseout="this.style.transform='scale(1)'"
+                    onerror="this.style.display='none'; this.parentElement.innerHTML = '<div style=\'background:#ccc; height:280px; display:flex; align-items:center; justify-content:center;\'><i class=\'fas fa-building\' style=\'font-size:60px; color:#999;\'></i></div>';"
+                    alt="Project ${index + 1}">
+            </div>
+        `).join('');
+
+        // Wire up lightbox after images are rendered
+        setupLightbox(imageFiles);
+
+    } catch (error) {
+        console.error('Error loading projects:', error);
+    }
+}
+
+function setupLightbox(imageFiles) {
+    const lightbox      = document.getElementById('lightbox');
+    const lightboxImg   = document.getElementById('lightbox-image');
+    const closeBtn      = document.getElementById('lightbox-close');
+    const prevBtn       = document.getElementById('lightbox-prev');
+    const nextBtn       = document.getElementById('lightbox-next');
+    let currentIndex    = 0;
+
+    function openLightbox(index) {
+        currentIndex = index;
+        lightboxImg.src = `/static/images/${imageFiles[currentIndex]}`;
+        lightbox.classList.remove('hidden');
+        document.body.style.overflow = 'hidden'; // prevent background scroll
+    }
+
+    function closeLightbox() {
+        lightbox.classList.add('hidden');
+        document.body.style.overflow = '';
+    }
+
+    function showPrev() {
+        currentIndex = (currentIndex - 1 + imageFiles.length) % imageFiles.length;
+        lightboxImg.src = `/static/images/${imageFiles[currentIndex]}`;
+    }
+
+    function showNext() {
+        currentIndex = (currentIndex + 1) % imageFiles.length;
+        lightboxImg.src = `/static/images/${imageFiles[currentIndex]}`;
+    }
+
+    // Click on any project image
+    document.getElementById('projects-container').addEventListener('click', (e) => {
+        const trigger = e.target.closest('.lightbox-trigger');
+        if (trigger) openLightbox(parseInt(trigger.dataset.index));
+    });
+
+    closeBtn.addEventListener('click', closeLightbox);
+    prevBtn.addEventListener('click', showPrev);
+    nextBtn.addEventListener('click', showNext);
+
+    // Close on backdrop click
+    lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+    });
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+        if (lightbox.classList.contains('hidden')) return;
+        if (e.key === 'Escape')     closeLightbox();
+        if (e.key === 'ArrowLeft')  showPrev();
+        if (e.key === 'ArrowRight') showNext();
+    });
+}
+        
+        
+        // Handle Contact Form
+        const contactForm = document.getElementById('contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+
+                const messageDiv = document.getElementById('form-message');
+                const submitBtn = contactForm.querySelector('button[type="submit"]');
+
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Sending...';
+
+                const formData = new FormData(contactForm);
+
+                try {
+                    const response = await fetch(contactForm.action, {
+                        method: 'POST',
+                        body: formData,
+                        headers: { 'Accept': 'application/json' }
+                    });
+
+                    if (response.ok) {
+                        messageDiv.className = 'bg-green-100 text-green-700 border border-green-400 p-4 rounded-lg';
+                        messageDiv.innerHTML = '<i class="fas fa-check-circle mr-2"></i>Thank you! Your message has been sent successfully.';
+                        contactForm.reset();
+                        setTimeout(() => { messageDiv.classList.add('hidden'); }, 5000);
+                    } else {
+                        const result = await response.json();
+                        messageDiv.className = 'bg-red-100 text-red-700 border border-red-400 p-4 rounded-lg';
+                        messageDiv.innerHTML = '<i class="fas fa-times-circle mr-2"></i>' + (result.error || 'Something went wrong. Please try again.');
+                    }
+
+                    messageDiv.classList.remove('hidden');
+
+                } catch (error) {
+                    messageDiv.className = 'bg-red-100 text-red-700 border border-red-400 p-4 rounded-lg';
+                    messageDiv.innerHTML = '<i class="fas fa-times-circle mr-2"></i>An error occurred. Please try again.';
+                    messageDiv.classList.remove('hidden');
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Send Message';
+                }
+            });
+        }
+
+        // Copy Email to Clipboard
+        const copyEmailElements = document.querySelectorAll('.copy-email');
+        copyEmailElements.forEach(element => {
+            element.addEventListener('click', () => {
+                const email = element.textContent;
+                navigator.clipboard.writeText(email).then(() => {
+                    const feedback = element.parentElement.nextElementSibling;
+                    feedback.style.display = 'block';
+                    setTimeout(() => {
+                        feedback.style.display = 'none';
+                    }, 2000);
+                }).catch(() => {
+                    alert('Failed to copy email');
+                });
+            });
+        });
+
+        // QR Code Logic - Generate 4 QR codes for social media
+        function loadQRCode() {
+            const script = document.createElement('script');
+            script.src = 'https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';
+            script.onload = () => {
+                // Facebook QR Code
+                const facebookContainer = document.getElementById('qr-facebook');
+                if (facebookContainer) {
+                    facebookContainer.innerHTML = '';
+                    new QRCode(facebookContainer, {
+                        text: 'https://www.facebook.com/share/17hYMNmkn7/',
+                        width: 80,
+                        height: 80,
+                        colorDark: '#000000',
+                        colorLight: '#ffffff',
+                        correctLevel: QRCode.CorrectLevel.H
+                    });
+                }
+                
+                // YouTube QR Code
+                const youtubeContainer = document.getElementById('qr-youtube');
+                if (youtubeContainer) {
+                    youtubeContainer.innerHTML = '';
+                    new QRCode(youtubeContainer, {
+                        text: 'https://youtube.com/@puriconstructionservices?si=0ZmFyfXYxe2LijEj/',
+                        width: 80,
+                        height: 80,
+                        colorDark: '#000000',
+                        colorLight: '#ffffff',
+                        correctLevel: QRCode.CorrectLevel.H
+                    });
+                }
+
+                // LinkedIn QR Code
+                const linkedinContainer = document.getElementById('qr-linkedin');
+                if (linkedinContainer) {
+                    linkedinContainer.innerHTML = '';
+                    new QRCode(linkedinContainer, {
+                        text: 'https://www.linkedin.com/company/puri-construction-services/',
+                        width: 80,
+                        height: 80,
+                        colorDark: '#000000',
+                        colorLight: '#ffffff',
+                        correctLevel: QRCode.CorrectLevel.H
+                    });
+                }
+                
+                // Instagram QR Code
+                const instagramContainer = document.getElementById('qr-instagram');
+                if (instagramContainer) {
+                    instagramContainer.innerHTML = '';
+                    new QRCode(instagramContainer, {
+                        text: 'https://www.instagram.com/puriconstructions?igsh=MWhoeW0xY3JxbXRyZw==',
+                        width: 80,
+                        height: 80,
+                        colorDark: '#000000',
+                        colorLight: '#ffffff',
+                        correctLevel: QRCode.CorrectLevel.H
+                    });
+                }
+            };
+            document.head.appendChild(script);
+        }
+
+        // Load data on page load
+        loadServices();
+        loadProjects();
+        loadQRCode();
+    });
+</script>
+{% endblock %}
